@@ -68,13 +68,6 @@ An end-to-end exploratory data analysis project focused on identifying employee 
 - Investigate retention challenges in high-attrition job roles.
 - Monitor employee satisfaction and work-life balance.
 
-## How to Run
-
-1. Clone the repository.
-2. Install dependencies using `pip install -r requirements.txt`.
-3. Open `notebook/employee_attrition_analysis.ipynb`.
-4. Run all notebook cells.
-
 ## Limitations
 
 The analysis identifies statistical associations rather than causal relationships. The observed attrition proportion does not represent an annual turnover rate. No predictive machine learning model was developed.
